@@ -13,12 +13,11 @@
 |3.|What should be the weight of the machine?|Maximum of 3 kgs|Constraint|
 |4.|Should the machine be user-friendly?|Yes|Objective|
 |5.|What are the features expected?|The machine should be able to indicate the completion of different levels and finally the completion of the game|Function|
-|6.|What is the budget to design the machine?|Rs 4000|Constraint|
-|7.|What should be the maximum dimension of the car?|       |Constraint|
+|6.|What is the budget to design the machine?|Rs.4000|Constraint|
+|7.|What should be the maximum dimension of the car?|  10*5     |Constraint|
 |8.|What is the maximum dimension of the machine?|2/2/2 feet|Constraint|
 |9.|The game should consist of how many levels?|  3   |Constraint|
-|10.|What should be the indication of the completion of the game?|    |Function|
-|11.|Should the game be entertaining?|yes|Objective|
+|10.|Should the game be entertaining?|yes|Objective|
 
 ### 1.2 Basic survey and requirements
 |Sl.no|Observation from surveys|Requirements|
@@ -61,17 +60,17 @@ Step 1:Prepare a list of design functions.
 |-|-|
 |1.|The car should be movable|
 |2.|The car should be steerable|
-|3.|The moment of the car should be controlled by a smart phone app controller|
+|3.|The movement of the car |
 |4.|The obstacles should be randomly appearing|
 |5.|The sensing of the car hitting the obstacle|
-|6.|The machine should be able to indicate the path|
-|7.|The machine should be able to control the hurdles|
-|8.|The machine should be able to maintain the targets|
-|9.|The machine should be able to display the number of levels crossed|
-|10.|The machine should be able to display the completion of the race|
+|6.|The machine should indicate the path|
+|7.|The machine should control the hurdles|
+|8.|The machine should maintain the targets|
+|9.|The machine should display the number of levels crossed|
+|10.|The machine should display the completion of the race|
 
 
-**Problem definition version 1.3**: Design a semi-automatic gaming machine, which is portable, user friendly and entertaining.The machine should be light weighted with the dimensions of 2*2*2.The dimensions of the car should be ____ and should complete 3 levels to win the game.The cost of the machine should not exceed more than Rs.4000.The car should be controlled by smart phone app controller,should be able to move and steerable.It should be able to sense the collision with the obstacle.The obstacles should be moving randomly.The machine should be able to indicate the path and display the completion of the race.It should be also be able to control the hurdles and maintain the targets.  
+**Problem definition version 1.3**: Design a semi-automatic gaming machine, which is portable, user friendly and entertaining.The machine should be light weighted with the dimensions of 2/2/2.The dimensions of the car should be 10*5 and should complete 3 levels to win the game.The cost of the machine should not exceed more than Rs.4000.The car should be controlled by smart phone app controller,should be able to move and steerable.It should be able to sense the collision with the obstacle.The obstacles should be moving randomly.The machine should be able to indicate the path and display the completion of the race.It should be also be able to control the hurdles and maintain the targets.  
 
 
 
