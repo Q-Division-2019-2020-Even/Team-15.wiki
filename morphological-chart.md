@@ -3,6 +3,8 @@
 |-|-|-|-|-|
 |Obstacles|Moving obstacles|Simple pendulum|Moving bridge|Logs and stones|
 |Indicating path|Direction boards|stickering|speaker| |
-|Targets|Fags|Slanted flags|Sound sensing|Sensing gates|
+|Targets|Flags|Slanted flags|Sound sensing|Sensing gates|
 |Completion of race|Display|Bubble game|Opening boxes|	
+|steering|-|-|-|-|
+|wireless control|applications|wi-fi|Bluetooth|-|
 
