@@ -28,3 +28,5 @@ A maze is a type of puzzle games where a player moves in complex and branched pa
 |2.|Magnetic table hockey|IR sensor, Jumper cables, Neodymium magnets, led stripe, jumping ball, evive|The stick inserted from the slot placed on the arena bed controls the striker|
 |3.|Cardboard pinball machine|Ramp, Bumper, Flipper, Lanes|Flipper mechanism|
 |4.|Marble maze|Arduino UNO, Micro servo motor, Breadboard, modulo joystick, Jumper wires| The object of the game is to try to tilt the play field to guide the marble to the end of the maze, without letting it fall into any of the holes|
+
+Refrences:
