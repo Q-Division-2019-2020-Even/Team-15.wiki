@@ -29,4 +29,18 @@ A maze is a type of puzzle games where a player moves in complex and branched pa
 |3.|Cardboard pinball machine|Ramp, Bumper, Flipper, Lanes|Flipper mechanism|
 |4.|Marble maze|Arduino UNO, Micro servo motor, Breadboard, modulo joystick, Jumper wires| The object of the game is to try to tilt the play field to guide the marble to the end of the maze, without letting it fall into any of the holes|
 
-Refrences:
+Refrences: 1.https://www.winkslots.com/skin/magazine/5-types-of-slot.php
+           2.https://www.instructables.com/id/Slot-Machine-Game/
+ 	   3.https://brainly.in/question/3991427
+           4. https://www.instructables.com/id/Exercise-Machine-USB-Game-Controller/
+           5. https://www.instructables.com/id/Kids-Game-to-Arduino-Enigma-Machine/
+           6.https://www.instructables.com/id/Candy-Claw-Machine-Arduino-Based-Arcade-Game/
+           7. https://forum.arduino.cc/index.php?topic=8646.0
+           8.https://www.topic.com/anatomy-of-a-pinball-machine
+
+
+
+
+
+
+
