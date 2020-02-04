@@ -5,6 +5,6 @@
 |Indicating path|Direction boards|stickering|speaker| 
 |Targets|Flags|Slanted flags|Sound sensing|Sensing gates|
 |Completion of race|Display|Flags|	
-|steering|-|-|-|-|
+|steering|haudralic steering|electric power steering|fully electric power steering|electric and electronic power steering|
 |wireless control|applications|wi-fi|Bluetooth|-|
 
