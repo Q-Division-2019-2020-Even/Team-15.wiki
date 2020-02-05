@@ -1,1 +1,1 @@
-![](https://github.com/Q-Division-2019-2020-Even/Team-15/blob/master/Capture.PNG)
+![](https://github.com/Q-Division-2019-2020-Even/Team-15/blob/master/apture.PNG)
