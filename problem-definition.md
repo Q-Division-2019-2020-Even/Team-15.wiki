@@ -22,7 +22,7 @@
 ### 1.2 Basic survey and requirements
 |Sl.no|Observation from surveys|Requirements|
 |-|-|-|
-|1.|Weight of the machine|It should be portable and easy to carry|
+|1.|Weight of the machine|It should not exceed 3 kg|
 |2.|Cost|Machine should be build with minimum budget|
 |3.|Materials used|The materials used must be light weight|
 |4.|Number of levels in the game|  2 |
