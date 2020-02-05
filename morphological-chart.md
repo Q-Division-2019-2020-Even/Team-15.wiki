@@ -6,5 +6,5 @@
 |Targets|Flags|Slanted flags|Sound sensing|Sensing gates|
 |Completion of race|Display|Flags|	
 |steering|hydraulic steering|electric power steering|fully electric power steering|electric and electronic power steering|
-|wireless control|bluetooth|wi-fi|||
+|control the movement of the car|bluetooth|wi-fi|joystick|USB|
 
