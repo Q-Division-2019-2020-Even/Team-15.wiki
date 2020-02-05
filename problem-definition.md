@@ -60,14 +60,13 @@ Step 1:Prepare a list of design functions.
 |-|-|
 |1.|The car should be movable|
 |2.|The car should be steerable|
-|3.|The movement of the car |
-|4.|The obstacles should be randomly appearing|
-|5.|The sensing of the car hitting the obstacle|
-|6.|The machine should indicate the path|
-|7.|The machine should control the hurdles|
-|8.|The machine should maintain the targets|
-|9.|The machine should display the number of levels crossed|
-|10.|The machine should display the completion of the race|
+|3.|The obstacles should be randomly appearing|
+|4.|The sensing of the car hitting the obstacle|
+|5.|The machine should indicate the path|
+|6.|The machine should control the hurdles|
+|7.|The machine should maintain the targets|
+|8.|The machine should display the number of levels crossed|
+|9.|The machine should display the completion of the race|
 
 
 **Problem definition version 1.3**: Design a semi-automatic gaming machine, which is portable, user friendly and entertaining.The machine should be light weighted with the dimensions of 2/2/2.The dimensions of the car should be 10*5 and should complete 2 levels to win the game.The cost of the machine should not exceed Rs.4000.The car should be controlled by smart phone app controller,should be movable and steerable.It should sense the collision with the obstacle.The obstacles should be moving randomly.The machine should indicate the path and display the completion of the race.It should be also control the hurdles and maintain the targets.  
