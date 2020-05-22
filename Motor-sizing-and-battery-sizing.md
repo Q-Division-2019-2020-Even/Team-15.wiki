@@ -1,4 +1,4 @@
-The total number of motors used are 3.
+#####  The total number of motors used are 3.
 *DC Motor
 *Mass of shaft(m)=100g=0.1 kg
 *Radius of the shaft(r)=0.75 cm
