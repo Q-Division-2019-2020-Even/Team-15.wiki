@@ -12,8 +12,9 @@ The total number of motors used are 3.
 *Battery  capacity=Maximum current consumption*No. of working hours=300*2*1=600 mAh
 *A battery of 12 V is required
 
-|-|-|-|-|-|-|
+
 |Sl No.|Selected motor type|Torque(in kg-cm)|rpm|Current consumption|Voltage required|
+|-|-|-|-|-|-|
 |1.|DC Motor-1|27.5|3.5|300 mA|12 V|
 |2.|DC Motor-2|27.5|3.5|300 mA|12 V|
 |3.|DC Motor-3|27.5|3.5|300 mA|12 V|
