@@ -5,11 +5,11 @@ The total number of motors used are 3.
 *Co-efficient of friction between nylon rod and nylon(u)=0.25  
 *Acceleration due to gravity(g)==9.8 m/s^2=980 cm/s^2  
 *Factor of safety(f)=1.5  
-*Force(F)=m*g*u=0.1*980*0.06=24.5 N  
-*Torque=F*r*f=24.5*0.75*1.5=27.5 kg-cm  
+*Force(F)=mxgxu=0.1x980x0.06=24.5 N  
+*Torque=Fxrxf=24.5x0.75x1.5=27.5 kg-cm  
 *DC Motor:3.5 rated rpm at 12 V  
 *Maximum current consumed by DC Motor=300 mA  
-*Battery  capacity=Maximum current consumption*No. of working hours=300*2*1=600 mAh  
+*Battery  capacity=Maximum current consumption*No. of working hours=300x2x1=600 mAh  
 *A battery of 12 V is required  
 
 
